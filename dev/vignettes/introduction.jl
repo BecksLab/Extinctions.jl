@@ -7,8 +7,7 @@
 
 # > note that this project is not officially hosted as a Julia package and so
 # > must be installed from github using 
-# > `Pkg.add https://github.com/TanyaS08/Extinctions.jl`. The same holds true
-# > for `SpeciesInteractionNetworks`
+# > `Pkg.add https://github.com/BecksLab/Extinctions.jl`. The same holds true
 
 # **Random:** Species order is randomly determined.
 
