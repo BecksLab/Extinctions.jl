@@ -17,6 +17,15 @@ using Test
     @test length(protected) == 1
     @test species(protected[end]) == spp
 
+    protected_list = extinction(
+        network,
+        [:plant, :wolf];
+        protect = :basal,
+        remove_disconnected = false,
+    )
+    @test :plant in species(protected_list[end])
+    @test :wolf ∉ species(protected_list[end])
+
     secondary = extinction(
         network,
         [:plant];
